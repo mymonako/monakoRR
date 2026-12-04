@@ -1,0 +1,22 @@
+{
+  "records": [
+    {
+      "id": "mrr_256252",
+      "recognized_name": "Monako",
+      "license_expiry": "2027-06-22",
+      "status": "active"
+    },
+    {
+      "id": "mrr_839174",
+      "recognized_name": "Venedik",
+      "license_expiry": "2027-09-15",
+      "status": "active"
+    },
+    {
+      "id": "mrr_491628",
+      "recognized_name": "Atlantis",
+      "license_expiry": "2028-01-30",
+      "status": "active"
+    }
+  ]
+}
